@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment secrets
+.env
+.env.local
+
+# Uploaded files / generated output (usually shouldn't be in git)
+backend/uploads/
+backend/generated_quotes/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
